@@ -22,9 +22,9 @@
     <!-- 同じ名前のまま中身を替えたファイルには ?v=日付 を付ける(Cloudflare が CSS・JS・画像を最大 4 時間とっておくので、
          付けないと新しい HTML と古い CSS・JS が組み合わさって崩れる)。中身を替えたら日付を上げる(同じ日に 2 度目なら -2 を付ける) -->
     <!-- ファビコン: 白い画面に W(ロゴと同じ書体)を映したテレビ。タブ用は小さくても読めるよう飾りを省いた版、ホーム画面用とヘッダー(images/logo-tv.svg)は描き込んだ版 -->
-    <link rel="icon" href="favicon.svg?v=20261228" type="image/svg+xml">
-    <link rel="icon" href="favicon-32.png?v=20261228" type="image/png" sizes="32x32">
-    <link rel="apple-touch-icon" href="apple-touch-icon.png?v=20261228">
+    <link rel="icon" href="favicon.svg?v=20261228-2" type="image/svg+xml">
+    <link rel="icon" href="favicon-32.png?v=20261228-2" type="image/png" sizes="32x32">
+    <link rel="apple-touch-icon" href="apple-touch-icon.png?v=20261228-2">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <!-- Web フォントの CSS は最初の描画を止めないよう、あとから効かせる(届くまでは手元の書体で出す)。使う太さだけ読む -->
@@ -113,7 +113,7 @@
     </div>
 
     <header class="site-header" data-part="links" data-chrome>
-        <a class="logo" href="#top" data-go="top"><img class="logo-icon" src="images/logo-tv.svg" alt="" width="64" height="64"><span class="logo-text">WSWS.WORKS</span></a>
+        <a class="logo" href="#top" data-go="top"><img class="logo-icon" src="images/logo-tv.svg?v=20261228-2" alt="" width="64" height="64"><span class="logo-text">WSWS.WORKS</span></a>
         <nav class="nav" aria-label="メインナビゲーション">
             <a href="#works" data-go="works">プロダクト</a>
             <a href="#bots" data-go="bots">ボット</a>
